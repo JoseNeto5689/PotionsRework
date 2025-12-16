@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "potions-rework",
+	"version": "${version}",
+	"name": "Potions Rework",
+	"description": "Mod to learn making mods for minecraft",
+	"authors": [
+		"TekPix"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/potions-rework/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.tekpix.potions_rework.PotionsRework"
+		],
+		"fabric-datagen": [
+			"com.tekpix.potions_rework.PotionsReworkDataGenerator"
+		],
+		"client": [
+			"com.tekpix.potions_rework.PotionsReworkClient"
+		]
+	},
+	"mixins": [
+		"potions-rework.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
